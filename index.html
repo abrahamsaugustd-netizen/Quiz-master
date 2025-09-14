@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Do You Know?</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>What Do You Know?</h1>
+            <p class="subject">Select a subject to begin</p>
+            <div class="score-display">
+                <span class="score-label">Score:</span>
+                <span class="score-value">0</span>
+            </div>
+        </header>
+
+        <div class="subjects">
+            <button class="subject-btn" data-subject="mathematics">Mathematics</button>
+            <button class="subject-btn" data-subject="literature">Literature</button>
+            <button class="subject-btn" data-subject="physics">Physics</button>
+            <button class="subject-btn" data-subject="science">Science</button>
+            <button class="subject-btn" data-subject="history">History</button>
+            <button class="subject-btn" data-subject="geography">Geography</button>
+            <button class="subject-btn" data-subject="technology">Technology</button>
+            <button class="subject-btn" data-subject="generalKnowledge">General Knowledge</button>
+        </div>
+
+        <div class="quiz-container hidden">
+            <div class="question-container">
+                <h2 class="question"></h2>
+                <div class="options">
+                    <!-- Options will be inserted here by JavaScript -->
+                </div>
+                <p class="explanation hidden"></p>
+                <button class="next-btn hidden">Next Question</button>
+            </div>
+            <div class="progress">
+                <div class="progress-bar"></div>
+                <span class="progress-text">Question <span class="current">0</span> of <span class="total">0</span></span>
+            </div>
+        </div>
+
+        <div class="result-container hidden">
+            <h2>Quiz Complete!</h2>
+            <p class="score">Your score: <span>0</span> out of <span>0</span></p>
+            <button class="restart-btn">Try Another Subject</button>
+        </div>
+    </div>
+
+    <script src="js/quiz-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
